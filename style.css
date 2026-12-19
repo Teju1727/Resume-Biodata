@@ -5,29 +5,30 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f5f2eb;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f7f5f0;
     color: #333333;
     line-height: 1.7;
 }
 
 header {
     background-color: #26352f;
-    color: #ffffff;
+    color: white;
     text-align: center;
-    padding: 30px 20px;
+    padding: 35px 20px;
 }
 
 header h1 {
-    color: #ffffff;
+    color: white;
     margin-bottom: 15px;
+    font-size: 30px;
 }
 
 nav a {
-    color: #ffffff;
+    color: white;
     text-decoration: none;
     margin: 15px;
-    font-weight: bold;
+    font-weight: 600;
 }
 
 nav a:hover {
@@ -35,17 +36,17 @@ nav a:hover {
 }
 
 main {
-    max-width: 900px;
-    margin: 45px auto;
-    padding: 30px;
-    background-color: #ffffff;
-    border-radius: 12px;
+    max-width: 950px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 10px;
     box-shadow: 0 5px 20px rgba(0,0,0,0.06);
 }
 
 h2 {
     color: #40584b;
-    margin-bottom: 12px;
+    margin-bottom: 15px;
 }
 
 a, a:visited {
@@ -60,7 +61,7 @@ a:hover {
 
 footer {
     background-color: #26352f;
-    color: #ffffff;
+    color: white;
     text-align: center;
     padding: 20px;
     margin-top: 35px;
